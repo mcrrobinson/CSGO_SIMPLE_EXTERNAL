@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30907.101
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CSGO_SIMPLE_EXTERNAL", "CSGO_SIMPLE_EXTERNAL\CSGO_SIMPLE_EXTERNAL.vcxproj", "{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Debug|x64.ActiveCfg = Debug|x64
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Debug|x64.Build.0 = Debug|x64
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Debug|x86.ActiveCfg = Debug|Win32
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Debug|x86.Build.0 = Debug|Win32
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Release|x64.ActiveCfg = Release|x64
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Release|x64.Build.0 = Release|x64
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Release|x86.ActiveCfg = Release|Win32
+		{0D0856D6-D8CC-47C0-BD64-184EFBE842DC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {732DA3E2-D454-492D-ADBB-C21D2928674D}
+	EndGlobalSection
+EndGlobal
